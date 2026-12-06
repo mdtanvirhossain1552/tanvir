@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
+<style>
+:root{--bg:#f4f7ff;--card:#fff;--text:#0a1230;--muted:#506088;--blue:#1d4fff;--blue2:#00b4ff;--line:#d9e3ff;--glow:rgba(29,79,255,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050a18;--card:#0b1430;--text:#e8eeff;--muted:#8fa0cc;--blue:#3d7bff;--blue2:#38c8ff;--line:#1a2750;--glow:rgba(61,123,255,.28)}}
+:root[data-theme="dark"]{--bg:#050a18;--card:#0b1430;--text:#e8eeff;--muted:#8fa0cc;--blue:#3d7bff;--blue2:#38c8ff;--line:#1a2750;--glow:rgba(61,123,255,.28)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,"Segoe UI",Arial,sans-serif;transition:background .3s,color .3s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+nav ul{display:flex;gap:20px;list-style:none;font-size:14px;color:var(--muted)}
+nav ul a:hover{color:var(--blue)}
+.tbtn{border:1px solid var(--line);background:var(--card);width:40px;height:40px;border-radius:50%;font-size:18px}
+@media(max-width:820px){nav ul{display:none}}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:70px 0 50px;position:relative}
+.hero:before{content:"";position:absolute;width:440px;height:440px;right:-90px;top:10px;background:radial-gradient(circle,var(--glow),transparent 70%);z-index:-1;animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.15)}}
+.tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--blue2);background:var(--card)}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:18px 0;font-weight:800}
+.grad{background:linear-gradient(90deg,var(--blue),var(--blue2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:540px}
+.cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;border:1px solid var(--line);background:var(--card);transition:.25s}
+.btn.p{background:linear-gradient(90deg,var(--blue),var(--blue2));color:#fff;border:0;box-shadow:0 8px 24px var(--glow)}
+.btn.wa{background:#25d366;color:#fff;border:0}
+.btn:hover{transform:translateY(-3px)}
+.photo{width:min(310px,80%);aspect-ratio:1;margin:auto;border-radius:30% 70% 60% 40%/40% 40% 60% 60%;background:linear-gradient(135deg,var(--blue),var(--blue2));padding:5px;animation:morph 9s ease-in-out infinite;box-shadow:0 20px 60px var(--glow)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+@keyframes morph{50%{border-radius:60% 40% 30% 70%/60% 30% 70% 40%}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.3s}
+.stat b{display:block;font-size:30px;color:var(--blue)}.stat span{color:var(--muted);font-size:14px}
+.card:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 14px 34px var(--glow)}
+section{padding:56px 0}
+h2{font-size:30px;margin-bottom:8px}.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.ic{font-size:30px;margin-bottom:10px}.card h3{font-size:18px;margin-bottom:6px}.card p,.card li{color:var(--muted);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips i{font-style:normal;font-size:12px;padding:3px 10px;border-radius:99px;background:var(--glow);color:var(--blue)}
+button.card{text-align:left;width:100%;display:block}
+.more{color:var(--blue);font-size:13px;font-weight:600;margin-top:12px;display:block}
+.tl{border-left:2px solid var(--line);padding-left:24px;display:grid;gap:18px}
+.tl .card{position:relative}.tl .card:before{content:"";position:absolute;left:-33px;top:26px;width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--blue2));box-shadow:0 0 0 4px var(--bg)}
+.when{font-size:13px;color:var(--blue2);font-weight:600}
+.card ul{padding-left:18px;margin-top:8px}
+.contact{text-align:center}.contact .card{max-width:680px;margin:auto;padding:40px 24px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.show{opacity:1;transform:none}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(3,8,24,.7);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.md{background:var(--card);border:1px solid var(--line);border-radius:22px;width:min(520px,100%);max-height:90vh;overflow:auto;padding:28px;position:relative;animation:pop .3s}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}}
+.x{position:absolute;right:14px;top:12px;border:0;background:none;font-size:26px;color:var(--muted)}
+.md h3{font-size:22px;margin-bottom:4px}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+textarea{min-height:100px;resize:vertical}
+.row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}.row .btn{flex:1;justify-content:center}
+.ok{margin-top:14px;font-size:14px;color:var(--blue2)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--card);border:1px solid var(--blue);padding:10px 18px;border-radius:12px;z-index:60;display:none;font-size:14px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:36px}.photo{order:-1;width:210px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.logo img{height:38px;width:auto;border-radius:10px;display:block}
+.logo>span:first-child{display:flex}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top"><span id="logo"></span><span id="brand"></span></a>
+<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul>
+<button class="tbtn" id="tg" aria-label="Toggle theme">🌙</button>
+</nav></div></header>
+<main class="wrap" id="top">
+<div class="hero"><div><span class="tag" id="tag"></span>
+<h1>Hi, I’m <span class="grad" id="hn"></span><br><span id="ty"></span><span class="grad">|</span></h1>
+<p id="intro"></p>
+<div class="cta"><button class="btn p" data-open="cm">Hire Me</button><a class="btn" data-cvl download>⬇ Download CV</a><a class="btn" href="#work">View My Work</a></div></div>
+<div class="photo"><img id="ph" alt="Photo"></div></div>
+<div class="stats rv" id="stats"></div>
+<section id="about" class="rv"><h2>About <span class="grad">Me</span></h2><p class="sub">Technical skill, problem-solving and clear communication.</p><div class="card"><p id="about-t"></p></div></section>
+<section id="services" class="rv"><h2>What I <span class="grad">Offer</span></h2><p class="sub">Services and support I provide.</p><div class="grid" id="sv"></div></section>
+<section id="skills" class="rv"><h2>Skills &amp; <span class="grad">Expertise</span></h2><p class="sub">Technologies I work with.</p><div class="grid" id="sk"></div></section>
+<section id="experience" class="rv"><h2>Experience &amp; <span class="grad">Education</span></h2><p class="sub">My professional journey.</p><div class="tl" id="ex"></div></section>
+<section id="work" class="rv"><h2>Featured <span class="grad">Work</span></h2><p class="sub">Click a card for details.</p><div class="grid" id="wk"></div></section>
+<section id="contact" class="contact rv"><h2>Let’s <span class="grad">Work Together</span></h2><p class="sub">Need reliable hosting or server support? Get in touch.</p>
+<div class="card"><p style="margin-bottom:8px" id="c-em"></p><p style="margin-bottom:22px" id="c-ph"></p>
+<div class="row" style="justify-content:center"><button class="btn p" data-open="cm">Send me a Message</button><a class="btn wa" data-wa target="_blank" rel="noopener">WhatsApp</a><a class="btn" data-cvl download>⬇ Download CV</a></div></div></section>
+</main>
+<footer id="ft"></footer>
+<div class="ov" id="cm"><div class="md" role="dialog" aria-modal="true" aria-label="Contact form"><button class="x" data-close aria-label="Close">×</button>
+<h3>Send me a <span class="grad">message</span></h3><p style="color:var(--muted);font-size:14px">I’ll get back to you as soon as possible.</p>
+<form id="fm" novalidate>
+<label for="n">Name *</label><input id="n" required autocomplete="name">
+<label for="p">Phone number *</label><input id="p" type="tel" required autocomplete="tel">
+<label for="e">Email address *</label><input id="e" type="email" required autocomplete="email">
+<label for="m">Message</label><textarea id="m"></textarea>
+<input id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<div class="row"><button class="btn p" type="submit">Submit</button><a class="btn wa" data-wa target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="row" style="margin-top:10px"><a class="btn" data-cvl download>⬇ Download my CV</a></div>
+<div class="ok" id="ok" role="status"></div></form></div></div>
+<div class="ov" id="wm"><div class="md"><button class="x" data-close aria-label="Close">×</button><span class="when" id="wc"></span><h3 id="wt"></h3><p id="wd" style="color:var(--muted);margin:8px 0"></p><ul id="wl" style="padding-left:18px;color:var(--muted);font-size:14.5px"></ul><div class="chips" id="wch"></div><div class="row"><button class="btn p" data-open="cm">Hire Me</button></div></div></div>
+<script>
+var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var D,W=[],LOGO='<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d7bff"/><stop offset="1" stop-color="#38c8ff"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#g)"/><path d="M10 11h20M20 11v18" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="29" cy="29" r="2.6" fill="#fff"/><circle cx="11" cy="29" r="2.6" fill="#fff" opacity=".6"/></svg>';
+var R=document.documentElement,tg=$('#tg');
+function setT(t){R.setAttribute('data-theme',t);tg.textContent=t==='dark'?'☀️':'🌙'}
+var s=null;try{s=localStorage.getItem('th-theme')}catch(e){}
+setT(s||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'));
+tg.onclick=function(){var t=R.getAttribute('data-theme')==='dark'?'light':'dark';setT(t);try{localStorage.setItem('th-theme',t)}catch(e){}};
+fetch('data.json?v='+Date.now()).then(function(r){return r.json()}).then(init).catch(function(){$('#top').innerHTML='<p style="padding:60px 0">Could not load data.json. Open this site from a web server (not from a local file).</p>'});
+function chips(a){return (a||[]).map(function(x){return '<i>'+esc(x)+'</i>'}).join('')}
+function init(d){D=d;var I=d.images||{};
+document.title=d.title||'';
+if(d.c1)R.style.setProperty('--blue',d.c1);if(d.c2)R.style.setProperty('--blue2',d.c2);
+$('#logo').innerHTML=I.logo?'<img src="'+esc(I.logo)+'" alt="Logo">':LOGO;
+$('#brand').innerHTML=esc(d.brand1)+' <span class="grad">'+esc(d.brand2)+'</span>';
+$('#tag').textContent=d.tag||'';$('#hn').textContent=d.hero||'';$('#intro').textContent=d.intro||'';
+if(I.photo)$('#ph').src=I.photo;else $('.photo').style.display='none';
+$$('[data-cvl]').forEach(function(a){if(I.cv)a.href=I.cv;else a.style.display='none'});
+$$('[data-wa]').forEach(function(a){if(d.wa)a.href='https://wa.me/'+encodeURIComponent(d.wa)+'?text='+encodeURIComponent('Hello, I found your portfolio and would like to talk.');else a.style.display='none'});
+$('#stats').innerHTML=(d.stats||[]).map(function(x){var m=/^(\d+)(\D*)$/.exec(x.value||'');return '<div class="stat"><b'+(m?' data-n="'+m[1]+'" data-s="'+esc(m[2])+'">0':'>'+esc(x.value))+'</b><span>'+esc(x.label)+'</span></div>'}).join('');
+$('#about-t').textContent=d.about||'';
+$('#sv').innerHTML=(d.services||[]).map(function(x){return '<div class="card"><div class="ic">'+esc(x.icon)+'</div><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p></div>'}).join('');
+$('#sk').innerHTML=(d.skills||[]).map(function(x){return '<div class="card"><h3>'+esc(x.title)+'</h3><div class="chips">'+chips(x.chips)+'</div></div>'}).join('');
+$('#ex').innerHTML=(d.experience||[]).map(function(x){return '<div class="card"><span class="when">'+esc(x.when)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.org)+'</p><ul>'+(x.points||[]).map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul></div>'}).join('');
+W=d.work||[];
+$('#wk').innerHTML=W.map(function(p,i){return '<button class="card" data-w="'+i+'"><div class="ic">'+esc(p.icon)+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.desc)+'</p><span class="more">View details →</span></button>'}).join('');
+$('#c-em').textContent='📧 '+(d.email||'');$('#c-ph').textContent='📱 '+(d.phone||'')+'  •  📍 '+(d.location||'');
+$('#ft').textContent=d.footer||'';
+typing(d.typing&&d.typing.length?d.typing:['']);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');e.target.querySelectorAll('[data-n]').forEach(function(n){var m=+n.dataset.n,c=0,i=setInterval(function(){c++;if(c>=m){c=m;clearInterval(i)}n.textContent=c+(c===m?(n.dataset.s||''):'')},250)});io.unobserve(e.target)}})},{threshold:.15});
+$$('.rv').forEach(function(e){io.observe(e)});}
+function typing(w){var wi=0,ci=0,del=false,ty=$('#ty');(function t(){var x=w[wi];ci+=del?-1:1;ty.textContent=x.slice(0,ci);var d=del?40:90;if(!del&&ci===x.length){del=true;d=1400}else if(del&&ci===0){del=false;wi=(wi+1)%w.length;d=300}setTimeout(t,d)})()}
+function openM(id){$$('.ov').forEach(function(o){o.classList.remove('on')});$('#'+id).classList.add('on')}
+function closeM(){$$('.ov').forEach(function(o){o.classList.remove('on')})}
+document.addEventListener('click',function(e){var t=e.target;
+var o=t.closest('[data-open]');if(o){openM(o.dataset.open);return}
+if(t.closest('[data-close]')||t.classList.contains('ov')){closeM();return}
+var k=t.closest('[data-w]');if(k){var p=W[k.dataset.w];$('#wc').textContent=p.meta||'';$('#wt').textContent=p.title;$('#wd').textContent=p.desc||'';$('#wl').innerHTML=(p.points||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('');$('#wch').innerHTML=chips(p.chips);openM('wm')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM()});
+$('#fm').addEventListener('submit',function(ev){ev.preventDefault();var n=$('#n').value.trim(),p=$('#p').value.trim(),e=$('#e').value.trim(),m=$('#m').value.trim(),ok=$('#ok');
+if(!n||!p||!e){ok.textContent='Please fill in name, phone and email.';return}
+if(!/^\S+@\S+\.\S+$/.test(e)){ok.textContent='Please enter a valid email address.';return}
+if(!/^[+\d][\d\s\-]{6,}$/.test(p)){ok.textContent='Please enter a valid phone number.';return}
+ok.textContent='Sending…';
+fetch('contact.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,phone:p,email:e,message:m,website:$('#hp').value})}).then(function(r){return r.json()}).then(function(j){if(j.ok){ok.textContent='Thank you, '+n+'! Your message has been sent. I will contact you soon.';$('#fm').reset()}else ok.textContent=j.error||'Could not send. Please try again.'}).catch(function(){
+var body='Name: '+n+'\nPhone: '+p+'\nEmail: '+e+'\n\nMessage:\n'+m,url='mailto:'+D.email+'?subject='+encodeURIComponent('Portfolio enquiry from '+n)+'&body='+encodeURIComponent(body);
+ok.innerHTML='Your email app should open with the message ready. If not, <a href="'+esc(url)+'" style="text-decoration:underline">tap here to send</a>.';var a=document.createElement('a');a.href=url;a.click()})});
+</script>
+</body></html>

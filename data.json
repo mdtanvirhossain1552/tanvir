@@ -1,0 +1,37 @@
+{
+"title":"Md. Tanvir Hossain — Hosting & Server Support Engineer",
+"brand1":"Tanvir","brand2":"Hossain","hero":"Md. Tanvir Hossain","tag":"● Open to new opportunities",
+"typing":["Hosting & Server Engineer","cPanel / WHM Expert","Technical Support Pro"],
+"intro":"Assistant System Engineer at ZenexCloud by Betopia, with an M.Sc. in CSE. I manage Linux hosting servers, control panels, DNS and email platforms, and give clients fast, reliable technical support.",
+"about":"I’m a dedicated IT professional working in web hosting, server management, email hosting and customer support. I hold an M.Sc. (2022) and a B.Sc. (2019) in Computer Science and Engineering from the Institute of Science and Technology (National University). Since 2023 I have worked hands-on with cPanel/WHM, DirectAdmin, Plesk, DNS, Zabbix monitoring and the Carbonio email platform. I thrive under pressure, handle multiple tasks efficiently and enjoy working directly with clients and teams.",
+"email":"mdtanvirhossain1552@gmail.com","phone":"01766378163","wa":"8801766378163","location":"Dhaka, Bangladesh",
+"footer":"© 2026 Md. Tanvir Hossain. All rights reserved.","c1":"","c2":"",
+"images":{"logo":"","photo":"uploads/photo.jpg","cv":"uploads/cv.pdf"},
+"stats":[{"value":"3+","label":"Years in Hosting Support"},{"value":"3","label":"Control Panels Managed"},{"value":"2","label":"Hosting Companies"},{"value":"M.Sc.","label":"Computer Science & Eng."}],
+"services":[
+{"icon":"🖥️","title":"Control Panel Management","text":"cPanel/WHM, DirectAdmin and Plesk: installation, configuration, SSH security and daily management."},
+{"icon":"🛡️","title":"Dedicated Servers","text":"Supermicro server installation, base OS setup, monitoring and troubleshooting."},
+{"icon":"☁️","title":"VPS & Linux Hosting","text":"Linux-based hosting servers, performance optimisation and day-to-day administration."},
+{"icon":"🌐","title":"Domain & DNS","text":"Domain management and DNS zones: A, MX, SPF, DKIM and DMARC records."},
+{"icon":"📧","title":"Email Hosting","text":"Carbonio and webmail/desktop setup, account creation and deliverability fixes."},
+{"icon":"🎧","title":"Technical Support","text":"SSL installation, website and hosting issues, handled with clear communication."}],
+"skills":[
+{"title":"Hosting & Panels","chips":["cPanel/WHM","DirectAdmin","Plesk","Domain & Web Hosting","Email Hosting"]},
+{"title":"Servers & Monitoring","chips":["Linux Administration","SSH Security","Zabbix","Server Maintenance"]},
+{"title":"DNS & Email","chips":["A / MX","SPF","DKIM","DMARC","Carbonio"]},
+{"title":"Networking & Web","chips":["OSI Model","IPv4","Networking Basics","HTML","CSS"]},
+{"title":"Tools","chips":["MS Word","MS Excel","MS PowerPoint"]},
+{"title":"Soft Skills","chips":["Communication","Client Handling","Teamwork","Works Under Pressure","Multitasking"]}],
+"experience":[
+{"when":"July 2025 – Present","title":"Assistant System Engineer","org":"ZenexCloud by Betopia Limited","points":["Manage Linux-based hosting servers and hosting support","Work with cPanel/WHM, DirectAdmin and Plesk","Configure MX, SPF, DKIM and DMARC records","Monitor services with Zabbix and troubleshoot performance"]},
+{"when":"Feb 2023 – July 2025","title":"Customer Support Engineer","org":"XeonBD – Complete Web Solution & Infrastructure Service Provider","points":["cPanel hosting, domain and SSL support","Installed cPanel/WHM and customised SSH security","Managed Carbonio email services","Assisted with Supermicro server installation and base OS setup"]},
+{"when":"2018 – 2020","title":"Field Investigator","org":"Force and Focus Ltd","points":["Field surveys and research data collection","Accurate reporting and documentation"]},
+{"when":"Education","title":"M.Sc. in Computer Science & Engineering","org":"Institute of Science and Technology (National University) · 2022 · CGPA 3.42/4.00","points":["B.Sc. in CSE · 2019 · CGPA 2.91/4.00","HSC (Science), Dr. Maleka College · 2014 · GPA 4.30/5.00","SSC (Science), Rayer Bazar High School · 2012 · GPA 4.31/5.00"]}],
+"work":[
+{"icon":"🚚","title":"cPanel/WHM Installation & SSH Hardening","desc":"Installed and configured cPanel/WHM servers and customised SSH security settings.","points":["Fresh cPanel/WHM installation","Custom SSH security configuration","Hosting account setup and support"],"chips":["cPanel","WHM","SSH","Linux"],"meta":"XeonBD · 2023–2025"},
+{"icon":"📧","title":"Carbonio Email Platform Management","desc":"Managed Carbonio email services, from account setup to troubleshooting.","points":["Mail account creation","Webmail and desktop client troubleshooting","Email hosting support"],"chips":["Carbonio","Webmail","Email"],"meta":"XeonBD · 2023–2025"},
+{"icon":"🌐","title":"DNS & Email Deliverability","desc":"Configured DNS zones so business email lands in inboxes.","points":["A and MX records","SPF, DKIM and DMARC setup","Zone troubleshooting"],"chips":["DNS","SPF","DKIM","DMARC"],"meta":"XeonBD & ZenexCloud"},
+{"icon":"🧰","title":"Dedicated Server Setup","desc":"Assisted with Supermicro server installation and base operating system setup.","points":["Hardware installation support","Base OS setup","Initial configuration"],"chips":["Supermicro","Linux","Dedicated"],"meta":"XeonBD · 2023–2025"},
+{"icon":"📈","title":"Server Monitoring with Zabbix","desc":"Monitored server services and troubleshot issues proactively.","points":["Zabbix service monitoring","Troubleshooting","Basic performance optimisation"],"chips":["Zabbix","Monitoring","Linux"],"meta":"ZenexCloud · 2025–Present"},
+{"icon":"🧩","title":"Multi-Panel Hosting Support","desc":"Supported clients across three major control panels.","points":["cPanel/WHM, DirectAdmin, Plesk","SSL installation","Website and hosting issue resolution"],"chips":["cPanel","DirectAdmin","Plesk","SSL"],"meta":"ZenexCloud · 2025–Present"}]
+}
